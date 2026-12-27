@@ -1,0 +1,119 @@
+{
+  "customers": 14000,
+  "margin": 0.2,
+  "loss": 1.0,
+  "repeats": 400,
+  "cases": {
+    "upgrade": {
+      "what": "A better model, trained on everyone",
+      "true_gain_per_1000": 10.8,
+      "rates": {
+        "0.0": {
+          "unseengate": {
+            "can't tell": 400
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 400
+        },
+        "0.02": {
+          "unseengate": {
+            "better": 66,
+            "can't tell": 334
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 389
+        },
+        "0.05": {
+          "unseengate": {
+            "better": 244,
+            "can't tell": 156
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 376
+        },
+        "0.1": {
+          "unseengate": {
+            "better": 336,
+            "can't tell": 64
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 364
+        },
+        "0.2": {
+          "unseengate": {
+            "better": 390,
+            "can't tell": 10
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 374
+        }
+      }
+    },
+    "shortcut": {
+      "what": "Retrained only on approved customers",
+      "true_gain_per_1000": -9.63,
+      "rates": {
+        "0.0": {
+          "unseengate": {
+            "can't tell": 400
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 400
+        },
+        "0.02": {
+          "unseengate": {
+            "can't tell": 358,
+            "worse": 41,
+            "better": 1
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 385
+        },
+        "0.05": {
+          "unseengate": {
+            "can't tell": 288,
+            "worse": 112
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 381
+        },
+        "0.1": {
+          "unseengate": {
+            "can't tell": 187,
+            "worse": 213
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 383
+        },
+        "0.2": {
+          "unseengate": {
+            "worse": 309,
+            "can't tell": 91
+          },
+          "usual_gate": {
+            "better": 400
+          },
+          "range_contains_truth": 381
+        }
+      }
+    }
+  }
+}
