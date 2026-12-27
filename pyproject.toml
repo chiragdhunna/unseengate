@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "unseengate"
+version = "0.1.0"
+description = "A model promotion gate that accounts for the outcomes you never see"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Chirag Dhunna" }]
+keywords = ["mlops", "fraud", "credit", "selective-labels", "model-evaluation"]
+dependencies = ["numpy>=2"]
+
+[project.scripts]
+unseengate = "unseengate.cli:main"
+
+[project.urls]
+Repository = "https://github.com/chiragdhunna/unseengate"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/unseengate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP"]
+ignore = ["E501"]
